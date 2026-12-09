@@ -1,4 +1,4 @@
-# AXIOM
+# LiftIQ
 
 ### AI-Powered Powerlifting Performance Analytics
 
